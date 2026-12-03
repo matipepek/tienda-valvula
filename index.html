@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./img/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <title>Inicio - Tienda Válvula</title>
+  </head>
+  <body>
+    <header>
+      <div class="header-contenido">
+        <a class="logo" href="./index.html">
+          <img class="logo-icono" src="./img/logo.svg" alt="" />
+          <span>Tienda Válvula</span>
+        </a>
+
+        <nav class="header-nav">
+          <ul>
+            <li><a href="./index.html" class="activo">Inicio</a></li>
+            <li><a href="./pages/contacto.html">Contacto</a></li>
+            <li class="nav-carrito">
+              <!-- Agregamos un link al carrito, con un ID para el contador -->
+              <a href="./pages/carrito.html" class="boton-carrito">
+                Carrito <span id="contador-carrito"></span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="inicio">
+        <h1>¡Bienvenido!</h1>
+        <p class="parrafo">
+          La plataforma donde tus juegos favoritos están a un clic de distancia
+          y tu billetera se evapora a la velocidad de la luz. Explorá el
+          catálogo, armá tu carrito y comprá (de mentira, tranquilo).
+        </p>
+      </section>
+
+      <section>
+        <h2 class="titulo-productos text-secondary">Nuestros productos</h2>
+        <!-- Agregamos un ID al div, ahora lo necesitamos -->
+        <div id="contenedor-tarjetas" class="contenedor-tarjetas">
+          <!-- Las tarjetas se generan desde index.js con los datos de productos.json -->
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-contenido">
+        <p>&copy; 2026 Matías Pepek. Todos los derechos reservados.</p>
+        <nav>
+          <ul class="footer-list">
+            <li>
+              <a
+                href="https://github.com/matipepek"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><img src="./img/github.svg" alt="GitHub"
+              /></a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/matipepek/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><img src="./img/instagram.svg" alt="instagram"
+              /></a>
+            </li>
+          </ul>
+        </nav>
+        <p class="footer-legal">
+          Proyecto educativo sin fines de lucro. Es una parodia y no está
+          afiliado a Valve ni a Steam. Los nombres y portadas de los juegos
+          pertenecen a sus respectivos dueños.
+        </p>
+      </div>
+    </footer>
+    <!-- Agregamos type module y enlace al index.js -->
+    <script src="./js/index.js" type="module"></script>
+  </body>
+</html>

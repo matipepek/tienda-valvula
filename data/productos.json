@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "nombre": "Portal",
+    "precio": 5.69,
+    "img": "img/portal.jpg"
+  },
+  {
+    "id": "2",
+    "nombre": "Portal 2",
+    "precio": 5.69,
+    "img": "img/portal-2.jpg"
+  },
+  {
+    "id": "3",
+    "nombre": "Half-Life",
+    "precio": 5.69,
+    "img": "img/half-life.jpg"
+  },
+  {
+    "id": "4",
+    "nombre": "Half-Life 2",
+    "precio": 5.69,
+    "img": "img/half-life-2.jpg"
+  },
+  {
+    "id": "5",
+    "nombre": "Hollow Knight",
+    "precio": 4.99,
+    "img": "img/hollow-knight.jpg"
+  },
+  {
+    "id": "6",
+    "nombre": "Red Dead Redemption 2",
+    "precio": 59.99,
+    "img": "img/red-dead-redemption-2.jpg"
+  },
+  {
+    "id": "7",
+    "nombre": "Elden Ring",
+    "precio": 47.99,
+    "img": "img/elden-ring.jpg"
+  },
+  {
+    "id": "8",
+    "nombre": "Cyberpunk 2077",
+    "precio": 44.99,
+    "img": "img/cyberpunk-2077.jpg"
+  },
+  {
+    "id": "9",
+    "nombre": "Half-Life 3",
+    "precio": 333.33,
+    "img": "img/half-life-3.jpg"
+  }
+]
